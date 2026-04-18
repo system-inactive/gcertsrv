@@ -3,3 +3,8 @@
 .devcontainer/
 *.pem
 *.csr
+*.log
+*.lastimage
+*.DS_Store
+**/.DS_Store
+*.sh
